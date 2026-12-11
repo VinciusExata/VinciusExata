@@ -52,4 +52,4 @@ Aqui você vai encontrar alguns dos meus projetos, automações e laboratórios 
 ---
 
 <p align="center">
-  Desenvolvido com 💻 e ☕ por Vincius
+  Desenvolvido com 💻 e ☕ por Vinicius
